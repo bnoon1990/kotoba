@@ -1,8 +1,10 @@
 [project]
 name = "kotoba"
 version = "0.1.0"
-description = "Japanese study MCP tool"
+description = "Japanese flashcards with spaced repetition, as an MCP server"
 readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
 authors = [{ name = "Ben Noon", email = "bnoon1990@gmail.com" }]
 requires-python = ">=3.14"
 dependencies = ["mcp[cli]>=2.3.0", "pydantic>=2.14.1"]
